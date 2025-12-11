@@ -1,0 +1,13 @@
+{
+  "name": "repro-unimport",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "repro": "eslint . --fix"
+  },
+  "devDependencies": {
+    "eslint": "^9.17.0",
+    "eslint-plugin-unimport": "^0.1.2",
+    "typescript": "^5.7.2"
+  }
+}
